@@ -1,0 +1,2 @@
+## Schnittstellen
+Alle Funktionen sollen eine Sinnvolle Rückgabe bieten und die erhobenen Daten nicht selbst speichern oder versenden. Als Beispiel dient die Screenshot Funktion. Hier soll ein Objekt der Bitmap- oder Image Klasse zurückgegeben werden. Die Verwaltung der Daten erfolgt über eine zentrale Funktion.
